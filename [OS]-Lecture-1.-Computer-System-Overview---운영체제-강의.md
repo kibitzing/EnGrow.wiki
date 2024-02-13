@@ -3,6 +3,13 @@ https://youtu.be/EdTtGv9w2sA?feature=shared
 ---
 진구
 
+와우..
+설명 너무 자세해서 좋네요.
+
+오늘은 세영 "버스" 타보겠습니다..ㅎㅎㅎㅎ 
+
+
+
 ---
 세영
 
