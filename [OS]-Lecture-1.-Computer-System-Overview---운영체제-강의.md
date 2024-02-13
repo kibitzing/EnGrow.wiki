@@ -6,6 +6,8 @@ https://youtu.be/EdTtGv9w2sA?feature=shared
 ---
 세영
 
+[Lecture 1 - Computer System Overview](https://yy0867.notion.site/Computer-System-Overview-6fb51ea68f4342cb9906a8f2b71c7cec?pvs=4)
+
 > **OS:** 하드웨어들을 효율적으로 관리하여 사용자나 응용 프로그램에게 서비스를 제공하는 소프트웨어
 > 
 
