@@ -3,6 +3,34 @@ https://www.youtube.com/watch?v=nxl_cUd55Ag&ab_channel=HPCLab.KOREATECH
 ---
 진구
 
+2-1
+커널의 정의? 핵심 부분, 메모리 상주, 빈번하게 사용됨, 시스템 관리
+
+2-2
+언제 OS를 도입해야 한다고 생각해야 할까?
+운영체제 역사
+- 배치 시스템 (모아서 처리)
+- 시분할 시스템 (지금?)
+  - 이때 까지만 해도 중앙 집권
+- Personal Computing
+  - 나 혼자 쓸래
+  - 프로세서 많아짐, 프로세서 관리 필요
+- Distributed Processing (network로 붙임, loosely coupled)
+  - node, ML 모델 학습에서도 노드라는 말을 많이 쓰는데 여기서 왔구나.
+
+- Real time Systems
+  - 이 안에 못하면 버림 ㄷ ㄷ..
+  - hard real-time (hart stop?)
+
+2-3
+커널 <> 유틸리티 (= 운영체제 - 커널, e.g. UI?)
+ <> 사용자 응용 프로그램
+단일구조 <> 계층구조 
+마이크로 커널 (필수 기능만)
+
+운영체제 = 관리
+
+원래 2-1만 들으려했는데..ㅋㅋ 다 들으셔서 저도 다 들었어요. ㅎㅎㅎㅎ
 
 ---
 세영
