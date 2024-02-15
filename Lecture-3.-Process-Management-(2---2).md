@@ -1,4 +1,4 @@
-[유튜브 링크](https://www.youtube.com/watch?v=MJTr37lgaMA&list=PLBrGAFAIyf5rby7QylRc6JxU5lzQ9c4tN&index=7)
+[유튜브 링크](https://youtu.be/MJTr37lgaMA?si=0yvhlOVGtDI1uJDh)
 ---
 진구
 
