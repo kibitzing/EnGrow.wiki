@@ -2,6 +2,22 @@
 ---
 진구
 
+Job vs Process
+
+Active vs Inactive (Passive) = 프로세스 vs 리소스
+메모리 -> CPU 
+
+preemption vs sleep (block)
+
+asleep -> ready (not running)
+
+메모리 뺏기면 
+- suspended
+- swap device 에 저장
+- 사진 찍어서 저장 (그래서 이미지)
+
+재밌네!
+
 ---
 세영
 
