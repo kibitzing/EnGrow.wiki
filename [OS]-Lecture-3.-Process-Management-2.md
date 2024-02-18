@@ -20,4 +20,4 @@ OS는 CPU가 간간히 돌리나? 그게 궁금해지네.
 
 퇴근하면서 망각해버렸네요 ㅋㅋ;
 
-(Lecture 3 - Process Management (2/2))[https://yy0867.notion.site/Process-Management-2-2-1cabefda22d742eeb96c3f325426e7e4?pvs=4]
+[Lecture 3 - Process Management (2/2)](https://yy0867.notion.site/Process-Management-2-2-1cabefda22d742eeb96c3f325426e7e4?pvs=4)
