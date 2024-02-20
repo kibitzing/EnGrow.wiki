@@ -5,7 +5,7 @@
 ---
 세영
 
-[Lecture 5 - Process Scheduling(1/4)](https://yy0867.notion.site/f0f0d7578aaa48ce90499ed5c97dc1f8?v=f27bb06ca64347b6a8dcd084b77dbed2&pvs=4)
+[Lecture 5 - Process Scheduling(1/4)](https://yy0867.notion.site/Process-Scheduling-1-4-83652841e97548bd8a33dba471b9b6d9?pvs=4)
 
 # 스케줄링
 
