@@ -6,6 +6,7 @@
 ---
 세영
 
+[Lecture 5 - Process Scheduling (2/4)](https://yy0867.notion.site/Process-Scheduling-2-4-5d3672534fc147e6984a2193de9dc0bc?pvs=4)
 
 알고리즘 | 선점/비선점 | 원리 | 장점 | 단점 | 시스템
 -- | -- | -- | -- | -- | --
