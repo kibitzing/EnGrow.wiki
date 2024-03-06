@@ -40,7 +40,7 @@
 
 
 <details>
-  <summary>Lecture 6 - Process Synchronization and Mutual Exclusion</summary>
+  <summary>Lecture 6 - Process Synchronization and Mutual Exclusion 👈</summary>
   <ol>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-1_7">Process Synchronization and Mutual Exclusion (1/7) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-2_7">Process Synchronization and Mutual Exclusion (2/7) ✅</a></li>
