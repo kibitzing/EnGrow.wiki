@@ -48,7 +48,7 @@
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-4_7">Process Synchronization and Mutual Exclusion (4/7) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-5_7">Process Synchronization and Mutual Exclusion (5/7) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-6_7">Process Synchronization and Mutual Exclusion (6/7) ✅</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-7_7">Process Synchronization and Mutual Exclusion (7/7)</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-7_7">Process Synchronization and Mutual Exclusion (7/7) 👈</a></li>
   </ol>
 </details>
 
