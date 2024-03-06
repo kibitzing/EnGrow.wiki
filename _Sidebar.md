@@ -1,40 +1,40 @@
 <details>
-  <summary>Lecture 1 - Computer System Overview</summary>
+  <summary>Lecture 1 - Computer System Overview ✅</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-1.-Computer-System-Overview---%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C- %EA%B0%95%EC%9D%98">Computer System Overview</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-1.-Computer-System-Overview---%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C- %EA%B0%95%EC%9D%98">Computer System Overview ✅</a></li>
   </ol>
 </details>
 
 <details>
-  <summary>Lecture 2 - OS Overview</summary>
+  <summary>Lecture 2 - OS Overview ✅</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-2.-OS-Overview">OS Overview</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-2.-OS-Overview">OS Overview ✅</a></li>
   </ol>
 </details>
 
 <details>
-  <summary>Lecture 3 - Process Management</summary>
+  <summary>Lecture 3 - Process Management ✅</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-3.-Process-Management">Process Management (1/2)</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-3.-Process-Management-2">Process Management (2/2)</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-3.-Process-Management">Process Management (1/2) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-3.-Process-Management-2">Process Management (2/2) ✅</a></li>
   </ol>
 </details>
 
 <details>
-  <summary>Lecture 4 - Thread Management</summary>
+  <summary>Lecture 4 - Thread Management ✅</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-4.-Thread-management">Thread Management</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-4.-Thread-management">Thread Management ✅</a></li>
   </ol>
 </details>
 
 
 <details>
-  <summary>Lecture 5 - Process Scheduling</summary>
+  <summary>Lecture 5 - Process Scheduling ✅</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-5-%E2%80%90-Process-Scheduling-(1-4)">Process Scheduling (1/4)</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-5-%E2%80%90-Process-Scheduling-(2-4)">Process Scheduling (2/4)</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-5-%E2%80%90-Process-Scheduling-(3-4)">Process Scheduling (3/4)</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-5.-Process-Scheduling-(4_4)-%E2%80%90-MLQ,-MFQ">Process Scheduling (4/4)</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-5-%E2%80%90-Process-Scheduling-(1-4)">Process Scheduling (1/4) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-5-%E2%80%90-Process-Scheduling-(2-4)">Process Scheduling (2/4) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-5-%E2%80%90-Process-Scheduling-(3-4)">Process Scheduling (3/4) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-5.-Process-Scheduling-(4_4)-%E2%80%90-MLQ,-MFQ">Process Scheduling (4/4) ✅</a></li>
   </ol>
 </details>
 
@@ -42,12 +42,12 @@
 <details>
   <summary>Lecture 6 - Process Synchronization and Mutual Exclusion</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-1_7">Process Synchronization and Mutual Exclusion (1/7)</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-2_7">Process Synchronization and Mutual Exclusion (2/7)</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-3_7">Process Synchronization and Mutual Exclusion (3/7)</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-4_7">Process Synchronization and Mutual Exclusion (4/7)</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-5_7">Process Synchronization and Mutual Exclusion (5/7)</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-6_7">Process Synchronization and Mutual Exclusion (6/7)</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-1_7">Process Synchronization and Mutual Exclusion (1/7) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-2_7">Process Synchronization and Mutual Exclusion (2/7) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-3_7">Process Synchronization and Mutual Exclusion (3/7) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-4_7">Process Synchronization and Mutual Exclusion (4/7) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-5_7">Process Synchronization and Mutual Exclusion (5/7) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-6_7">Process Synchronization and Mutual Exclusion (6/7) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-7_7">Process Synchronization and Mutual Exclusion (7/7)</a></li>
   </ol>
 </details>
