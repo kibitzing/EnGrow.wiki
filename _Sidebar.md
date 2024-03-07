@@ -40,7 +40,7 @@
 
 
 <details>
-  <summary>Lecture 6 - Process Synchronization and Mutual Exclusion 👈</summary>
+  <summary>Lecture 6 - Process Synchronization and Mutual Exclusion ✅</summary>
   <ol>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-1_7">Process Synchronization and Mutual Exclusion (1/7) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-2_7">Process Synchronization and Mutual Exclusion (2/7) ✅</a></li>
@@ -48,15 +48,15 @@
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-4_7">Process Synchronization and Mutual Exclusion (4/7) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-5_7">Process Synchronization and Mutual Exclusion (5/7) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-6_7">Process Synchronization and Mutual Exclusion (6/7) ✅</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-7_7">Process Synchronization and Mutual Exclusion (7/7) 👈</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-6.-Process-Synchronization-and-Mutual-Exclusion-7_7">Process Synchronization and Mutual Exclusion (7/7) ✅</a></li>
   </ol>
 </details>
 
 
 <details>
-  <summary>Lecture 7 - Deadlock</summary>
+  <summary>Lecture 7 - Deadlock 👈</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(1_5)">Deadlock (1/5)</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(1_5)">Deadlock (1/5) 👈</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(2_5)">Deadlock (2/5)</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(3_5)">Deadlock (3/5)</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(4_5)">Deadlock (4/5)</a></li>
