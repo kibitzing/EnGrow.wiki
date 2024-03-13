@@ -59,8 +59,8 @@
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(1_5)">Deadlock (1/5) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(2_5)">Deadlock (2/5) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(3_5)">Deadlock (3/5) ✅</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(4_5)">Deadlock (4/5) 👈</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(5_5)">Deadlock (5/5)</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(4_5)">Deadlock (4/5) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(5_5)">Deadlock (5/5) 👈</a></li>
   </ol>
 </details>
 
