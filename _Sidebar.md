@@ -54,20 +54,20 @@
 
 
 <details>
-  <summary>Lecture 7 - Deadlock 👈</summary>
+  <summary>Lecture 7 - Deadlock ✅</summary>
   <ol>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(1_5)">Deadlock (1/5) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(2_5)">Deadlock (2/5) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(3_5)">Deadlock (3/5) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(4_5)">Deadlock (4/5) ✅</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(5_5)">Deadlock (5/5) 👈</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-7.-Deadlock-(5_5)">Deadlock (5/5) ✅</a></li>
   </ol>
 </details>
 
 <details>
-  <summary>Lecture 8 - Memory Management</summary>
+  <summary>Lecture 8 - Memory Management 👈</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-8.-Memory-Management-(1_3)">Memory Management (1/3)</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-8.-Memory-Management-(1_3)">Memory Management (1/3) 👈</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-8.-Memory-Management-(2_3)">Memory Management (2/3)</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-8.-Memory-Management-(3_3)">Memory Management (3/3)</a></li>
   </ol>
