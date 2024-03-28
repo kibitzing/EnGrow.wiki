@@ -74,12 +74,12 @@
 </details>
 
 <details>
-  <summary>Lecture 9 - Virtual Memory👈</summary>
+  <summary>Lecture 9 - Virtual Memory 👈</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-9.-Virtual-Memory-(1_5)">Virtual Memory (1/5)👈</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-9.-Virtual-Memory-(2_5)">Virtual Memory (2/5)👈</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-9.-Virtual-Memory-(3_5)">Virtual Memory (3/5)</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-9.-Virtual-Memory-(4_5)">Virtual Memory (4/5)</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-9.-Virtual-Memory-(1_5)">Virtual Memory (1/5) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-9.-Virtual-Memory-(2_5)">Virtual Memory (2/5) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-9.-Virtual-Memory-(3_5)">Virtual Memory (3/5) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-9.-Virtual-Memory-(4_5)">Virtual Memory (4/5) 👈</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-9.-Virtual-Memory-(5_5)">Virtual Memory (5/5)</a></li>
   </ol>
 </details>
