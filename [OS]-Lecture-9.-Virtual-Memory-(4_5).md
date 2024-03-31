@@ -11,3 +11,21 @@
 
 ---
 세영
+
+Segmentation System:
+
+- 프로그램을 논리적으로 분할, block의 크기가 다를 수 있음
+- 미리 잘라놓을 수 없음
+- Internal fragmentation은 없지만 External은 발생 가능
+- v = (s, d) // v: virtual address, s: segment number, d: offset
+
+Segment Map Table:
+
+- PMT, BMT와 비슷하지만 segment length, protection bits 행이 추가됨
+- v = (s, d)로 entry를 찾고 3가지 검사 실행
+    - fault, overflow, protection
+
+Paging system보다:
+
+- 관리 overhead가 큼
+- SMT용 메모리 공간 및 접근이 필요 (전용 HW 사용으로 해결 가능)
