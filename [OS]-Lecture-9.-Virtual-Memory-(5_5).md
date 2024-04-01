@@ -10,3 +10,15 @@
 
 ---
 세영
+
+### Hybrid Paging/Segmentation
+
+- 논리 단위의 segment로 분할 → segment를 고정 크기의 page로 분할
+- Address Mapping: v = (s, p, d)
+    - segment_number, page_number, offset_in_page
+- SMT, PMT 모두 사용 (프로세스마다 SMT, Segment마다 PMT)
+    - SMT에는 residence bit가 빠지고 PMT address가 추가
+    - PMT가 residence bit를 가짐
+- 한계점:
+    - 전체 테이블 수 증가: 메모리 소모가 크고 address mapping이 복잡
+    - Direct mapping은 메모리 접근이 3배
