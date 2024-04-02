@@ -87,8 +87,8 @@
 <details>
   <summary>Lecture 10 - Virtual Memory Management 👈</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(1_6)">Virtual Memory Management (1/6) 👈</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(2_6)">Virtual Memory Management (2/6)</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(1_6)">Virtual Memory Management (1/6) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(2_6)">Virtual Memory Management (2/6) 👈</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(3_6)">Virtual Memory Management (3/6)</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(4_6)">Virtual Memory Management (4/6)</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(5_6)">Virtual Memory Management (5/6)</a></li>
