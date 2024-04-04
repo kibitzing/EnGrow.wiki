@@ -2,7 +2,7 @@
 
 ---
 진구
-
+- upper bound lower bound를 정해두고 고안한 알고리즘을 평가하는 사고방식 Min 알고리즘이 ub, random이 lb
 ---
 세영
 
