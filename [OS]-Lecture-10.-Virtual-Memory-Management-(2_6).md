@@ -11,3 +11,27 @@
 
 ---
 세영
+
+Software components
+
+- 가상 메모리를 적절히 관리하려면 여러 소프트웨어 기법이 필요함
+- Allocation strategies
+    - 각 프로세스에게 얼마만큼의 메모리를 줄 것인가? → Fixed/Variable allocation
+    - 너무 크게 주면 메모리 낭비, 너무 적게 주면 Page fault rate 늘어남
+- Fetch strategies
+    - Demand fetch: 프로세스가 참조하는 페이지들만 적재, page fault overhead 늘어남 → 주로 이거 씀
+    - Anticipatory fetch: 참조될 가능성이 높은 page 예측해서 미리 적재, 예측 자체 및 잘못된 예측 시에 자원 낭비가 큼
+- Placement strategies
+    - 페이징 시스템에서는 불필요
+    - Segmentation에서는 first/best/worst/next-fit,
+- Replacement strategies
+    - 새로운 page를 어느 page로 교체할지에 대한 기법
+- Cleaning strategies
+    - 변경된 page (dirty-page)를 언제 write-back할지 결정하는 기법
+    - Demand cleaning: 메모리에서 해제될 때 실행 → 주로 이거 씀
+    - Anticipatory cleaning: 더 이상 변경 가능성이 없다고 판단되면 미리 실행, write-back 후 내용이 수정되면 overhead 발생
+- Load Control strategies
+    - multi-programming degree를 조절하는 기법, plateau 상태를 유지해야 좋음
+    - 너무 적게 조절하면 자원 낭비
+    - 너무 크게 조절하면 자원 경쟁 심화, Thrashing 발생
+    - Thrashing: 너무 많은 프로세스가 page를 사용하므로 과도한 page fault가 발생하는 현상
