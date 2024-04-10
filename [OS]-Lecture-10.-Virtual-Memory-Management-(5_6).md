@@ -24,3 +24,19 @@
     - 이건 페이지 유지비용과 페이지폴트 비용을 고려하여 결정
 ---
 세영
+
+Replacement Strategies - Variable allocation
+
+---
+
+Working Set algorithm
+
+- Working Set: Process가 특정 시점(∆)에 자주 참조하는 page들의 집합
+- W(t, ∆) = [t-∆, t]동안 참조된 page들의 집합
+- Locality 기반, Memory allocation이 가변이고 ∆이 고정됨 → ∆의 값이 성능을 결정
+- 프로세스가 변하면 Working set이 변하므로 working set 크기가 변해야 함
+- 성능 평가할 때는 page fault 뿐만 아니라 page frame 할당받은 개수도 있어야 함
+
+---
+
+24:30
