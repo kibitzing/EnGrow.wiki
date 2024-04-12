@@ -39,4 +39,22 @@ Working Set algorithm
 
 ---
 
-24:30
+Page Fault Frequency (PFF) algorithm
+
+- Page fault가 나면 관리하자 → low overhead
+- Residence set size를 page fault rate에 따라 결정
+- Process:
+    1. page fault 발생 시 IFT (Inter Fault Time) 계산
+    2. IFT > t → 페이지 폴트 적으니까 IFT 동안 참조된 page들만 유지
+    3. IFT ≤ t → 페이지 폴트 자주 일어나니까 page 유지하고 현재 참조된 Page를 추가 적재 (메모리 할당 증가)
+
+---
+
+Variable MIN (VMIN) algorithm
+
+- 평균 메모리 할당량과 page fault 발생 횟수 모두 고려했을 때의 Optimal
+- Page reference string을 미리 알고 있어야 해서 구현 불가능
+    - page r이 t에 참조되면, r이 (t, t + ∆] 사이에 다시 참조되는지 확인
+- 최적 성능을 위한 ∆ 값은? `∆ = R / U`
+    - U: page를 한 번의 참조 시간동안 유지하는 비용
+    - R: page fault 발생 시 처리 비용
