@@ -85,21 +85,21 @@
 </details>
 
 <details>
-  <summary>Lecture 10 - Virtual Memory Management 👈</summary>
+  <summary>Lecture 10 - Virtual Memory Management ✅</summary>
   <ol>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(1_6)">Virtual Memory Management (1/6) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(2_6)">Virtual Memory Management (2/6) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(3_6)">Virtual Memory Management (3/6) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(4_6)">Virtual Memory Management (4/6) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(5_6)">Virtual Memory Management (5/6) ✅</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(6_6)">Virtual Memory Management (6/6)👈</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-10.-Virtual-Memory-Management-(6_6)">Virtual Memory Management (6/6) ✅</a></li>
   </ol>
 </details>
 
 <details>
-  <summary>Lecture 11 - File System</summary>
+  <summary>Lecture 11 - File System 👈</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(1_5)">File System (1/5)</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(1_5)">File System (1/5) 👈</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(2_5)">File System (2/5)</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(3_5)">File System (3/5)</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(4_5)">File System (4/5)</a></li>
