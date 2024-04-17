@@ -12,3 +12,17 @@
 
 ---
 세영
+
+File System
+
+- File: 보조기억장치에 저장된 연관된 정보의 집합
+    - 보조기억장치 할당의 최소 단위, Byte들의 집합
+    - Program file, Data file로 분류
+    - Text file, Binary file로 분류
+    - 다양한 속성을 가지고 있음
+    - Operations: CRUD, Reposition(mv) 등 → OS는 system call로 operation들을 제공해야 함
+    - Access: Sequential (`fgetc()`), Directed (`seek()`), Indexed (`file[index[2]]`)
+- Directory structure: 파일들의 정보를 구성 및 제공
+    - Operations: List, CRUD, Rename, Traverse → OS는 system call로 operation들을 제공해야 함
+- Partition: Directory의 집합을 논리/물리적으로 구분 (Virtual disk)
+- Mounting: 현재 file system을 다른 file system에 붙이는 것
