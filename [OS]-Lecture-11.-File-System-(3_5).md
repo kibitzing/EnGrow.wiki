@@ -2,6 +2,10 @@
 
 ---
 진구
+- 쉬움 주의..ㅋㅋ
+- symbolic link를 acyclic graph로 볼 수 있구나
+  - cyclic이면 왜 안 될까? infinite loop issue?
+- 맥, 우분투, 윈도우는 cyclic을 허용할까?
 
 ---
 세영
