@@ -15,3 +15,15 @@
 
 ---
 세영
+
+<p>File System 구현</p>
+<p>Allocation method</p>
+
+Method | 방식 | 장점 | 단점
+-- | -- | -- | --
+Continuous allocation | 연속된 블록을 한 파일에 할당 | 순차적인 접근 → 효율적으로 파일 접근 가능 | 공간 확보 어려움, 외부 단편화, 파일이 커지는 것을 고려해야 하므로 크기 결정이 어려움
+Linked allocation (Discontinuous allocation) | Linked list로 블록을 연결하는 방법, 디렉토리는 각 파일의 첫 블록에 대한 포인터를 가짐, FAT 사용 → MS-DOS, Windows 등에 사용 | 단순함, 외부 단편화 없음 | 직접 접근에 비해 비효율적, 포인터 저장을 위한 공간 필요, 사용자가 포인터를 건드릴 수 있는 신뢰성 문제
+Indexed allocation (Discontinuous allocation) | 파일이 저장된 블록의 정보(포인터)를 인덱스 블록에 모아두는 방법, Unix 등에 사용 | 직접 접근 시 효율적 | 순차 접근 시 비효율적, 파일마다 인덱스 블록을 유지 (공간 낭비, 블록 크기에 따라 파일 최대 크기 제한)
+
+
+<!-- notionvc: ddfb582f-9763-43a4-9cc7-36957861b607 -->
