@@ -97,20 +97,20 @@
 </details>
 
 <details>
-  <summary>Lecture 11 - File System 👈</summary>
+  <summary>Lecture 11 - File System ✅</summary>
   <ol>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(1_5)">File System (1/5) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(2_5)">File System (2/5) ✅</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(3_5)">File System (3/5) ✅</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(4_5)">File System (4/5) 👈</a></li>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(5_5)">File System (5/5)</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(4_5)">File System (4/5) ✅</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-11.-File-System-(5_5)">File System (5/5) ✅</a></li>
   </ol>
 </details>
 
 <details>
-  <summary>Lecture 12 - I/O System, Disk Scheduling, RAID Architecture</summary>
+  <summary>Lecture 12 - I/O System, Disk Scheduling, RAID Architecture 👈</summary>
   <ol>
-    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-12.-IO-System">I/O System</a></li>
+    <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-12.-IO-System">I/O System 👈</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-12.-Disk-Scheduling">Disk Scheduling</a></li>
     <li><a href="https://github.com/kibitzing/EnGrow/wiki/%5BOS%5D-Lecture-12.-RAID-Architecture">RAID Architecture</a></li>
   </ol>
