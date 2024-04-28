@@ -11,3 +11,4 @@ https://youtu.be/xlKz4HteK0U?si=-VV-EN_4tAjPznim
   - 그리고 장점들을 잘 합친 끝판왕 등장
 
 ---
+세영
